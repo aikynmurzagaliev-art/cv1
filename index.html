@@ -65,89 +65,269 @@
                 </div>
             </section>
         </div>
-        <section id="projects" class="page"><h2>Projects</h2><div class="cards"><a class="card first" href="#ai-plugin"><div class="cover art a1"><b>Prompt → Blueprint</b></div><div><small>Newest · early prototype v0.1</small><h3>AI Blueprint Assistant</h3><p>Describe a gameplay idea in plain English and get a compiled Unreal Engine 5 Blueprint.</p><p class="tags"><span>C++</span><span>AI</span><span>Unreal Engine 5.9</span><span>Slate</span><span>Ollama</span></p><em>Open details →</em></div></a><a class="card" href="#air-combat"><div class="cover" style="background-image:url(https://i.ytimg.com/vi/CyWDVVjbfRc/hqdefault.jpg),linear-gradient(135deg,#9ec5ff,#4a6fd8)"><b>▶ Video</b></div><div><small>In progress</small><h3>Air Combat Prototype</h3><p>Third-person aerial combat with a modular architecture.</p><p class="tags"><span>UE5</span><span>C++</span><span>Blueprints</span></p><em>Open details →</em></div></a><a class="card" href="#roosters-tail"><div class="cover" style="background-image:url(https://i.ytimg.com/vi/ZSRi9dW0LM0/hqdefault.jpg),linear-gradient(135deg,#d9b8ff,#7a56b8)"><b>▶ Video</b></div><div><small>Game</small><h3>Rooster's Tail</h3><p>Dark fairy-tale exploration where collected pages change the ending.</p><p class="tags"><span>C++</span><span>Blueprints</span><span>UMG</span></p><em>Open details →</em></div></a><a class="card" href="#stack-o-bot"><div class="cover" style="background-image:url(images/level.jpg)"></div><div><small>Gameloft test task</small><h3>Stack O Bot Challenge</h3><p>New mechanics and speedrun challenges in Epic's sample project.</p><p class="tags"><span>Blueprints</span><span>StateTree</span></p><em>Open details →</em></div></a><a class="card" href="#hunting-season"><div class="cover art a2"><b>Arcade hunting</b></div><div><small>Game</small><h3>Hunting Season</h3><p>Arcade hunting game with a simple loop and progression.</p><p class="tags"><span>Blueprints</span><span>AI basics</span></p><em>Open details →</em></div></a></div></section>
+
+        <section id="projects" class="page">
+            <h2>Projects</h2>
+            <div class="cards">
+
+                <a class="card first" href="#ai-plugin">
+                    <div class="cover" style="background-image:url(https://i.ytimg.com/vi/wB39CgfU6E8/hqdefault.jpg),linear-gradient(135deg,#9ec5ff,#4a6fd8)">
+                        <b>▶ Video</b>
+                    </div>
+                    <div>
+                        <small>Newest · early prototype v0.1</small>
+                        <h3>AI Blueprint Assistant</h3>
+                        <p>Describe a gameplay idea in plain English and get a compiled Unreal Engine 5 Blueprint.</p>
+                        <p class="tags"><span>C++</span><span>AI</span><span>Unreal Engine 5.9</span><span>Slate</span><span>Ollama</span></p>
+                        <em>Open details →</em>
+                    </div>
+                </a>
+
+                <a class="card" href="#air-combat">
+                    <div class="cover" style="background-image:url(https://i.ytimg.com/vi/CyWDVVjbfRc/hqdefault.jpg),linear-gradient(135deg,#9ec5ff,#4a6fd8)">
+                        <b>▶ Video</b>
+                    </div>
+                    <div>
+                        <small>In progress</small>
+                        <h3>Air Combat Prototype</h3>
+                        <p>Third-person aerial combat with a modular architecture.</p>
+                        <p class="tags"><span>UE5</span><span>C++</span><span>Blueprints</span></p>
+                        <em>Open details →</em>
+                    </div>
+                </a>
+
+                <a class="card" href="#roosters-tail">
+                    <div class="cover" style="background-image:url(https://i.ytimg.com/vi/ZSRi9dW0LM0/hqdefault.jpg),linear-gradient(135deg,#d9b8ff,#7a56b8)">
+                        <b>▶ Video</b>
+                    </div>
+                    <div>
+                        <small>Game</small>
+                        <h3>Rooster's Tail</h3>
+                        <p>Dark fairy-tale exploration where collected pages change the ending.</p>
+                        <p class="tags"><span>C++</span><span>Blueprints</span><span>UMG</span></p>
+                        <em>Open details →</em>
+                    </div>
+                </a>
+
+                <a class="card" href="#stack-o-bot">
+                    <div class="cover" style="background-image:url(images/level.jpg)"></div>
+                    <div>
+                        <small>Gameloft test task</small>
+                        <h3>Stack O Bot Challenge</h3>
+                        <p>New mechanics and speedrun challenges in Epic's sample project.</p>
+                        <p class="tags"><span>Blueprints</span><span>StateTree</span></p>
+                        <em>Open details →</em>
+                    </div>
+                </a>
+
+                <a class="card" href="#hunting-season">
+                    <div class="cover art a2"><b>Arcade hunting</b></div>
+                    <div>
+                        <small>Game</small>
+                        <h3>Hunting Season</h3>
+                        <p>Arcade hunting game with a simple loop and progression.</p>
+                        <p class="tags"><span>Blueprints</span><span>AI basics</span></p>
+                        <em>Open details →</em>
+                    </div>
+                </a>
+
+            </div>
+        </section>
 
     </main>
 
     <dialog id="sheet" aria-label="Project details"><button class="close" aria-label="Close">✕</button><div id="sheet-body"></div></dialog>
     <dialog id="zoom" aria-label="Screenshot"><img alt=""></dialog>
+
     <template id="t-ai-plugin">
         <small>Newest · early prototype v0.1</small>
         <h2>AI Blueprint Assistant</h2>
         <p class="tags"><span>C++</span><span>AI</span><span>Unreal Engine 5.9</span><span>Slate</span><span>Ollama</span></p>
-        <div class="player" data-yt="wB39CgfU6E8" style="background-image:url(https://i.ytimg.com/vi/wB39CgfU6E8/hqdefault.jpg)"><a href="https://www.youtube.com/watch?v=wB39CgfU6E8" target="_blank" rel="noopener">▶ Watch on YouTube</a></div>
+
+        <div class="player" data-yt="wB39CgfU6E8" style="background-image:url(https://i.ytimg.com/vi/wB39CgfU6E8/hqdefault.jpg)">
+            <a href="https://www.youtube.com/watch?v=wB39CgfU6E8" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+        </div>
+
         <p>An editor plugin: you type a request, and it creates the nodes, wires the pins, compiles the Blueprint and opens it. The result is a normal Blueprint, and the plugin is not needed in a packaged game.</p>
         <p class="prompt">&gt; Print "Hello" two seconds after the game starts</p>
+
         <h4>How it works</h4>
-        <ol class="flow"><li><b>Your request</b>typed in the editor window</li><li><b>LLM client</b>any OpenAI-compatible API, local or cloud</li><li><b>JSON graph</b>the model only describes the graph</li><li><b>C++ builder</b>creates nodes and checks connections</li><li><b>Blueprint</b>compiled and ready to edit</li></ol>
+        <ol class="flow">
+            <li><b>Your request</b>typed in the editor window</li>
+            <li><b>LLM client</b>any OpenAI-compatible API, local or cloud</li>
+            <li><b>JSON graph</b>the model only describes the graph</li>
+            <li><b>C++ builder</b>creates nodes and checks connections</li>
+            <li><b>Blueprint</b>compiled and ready to edit</li>
+        </ol>
+
         <p>The model never touches Unreal objects. It uses a fixed vocabulary of nodes, and mistakes are reported in the log instead of crashing the editor.</p>
+
         <h4>Features</h4>
-        <ul><li>Works with Ollama, LM Studio or a cloud API</li><li>Asynchronous requests, so the editor does not freeze</li><li>Automatic node layout and pin type conversion</li><li>Clear error reporting</li><li>API key stored per user or read from an environment variable</li></ul>
+        <ul>
+            <li>Works with Ollama, LM Studio or a cloud API</li>
+            <li>Asynchronous requests, so the editor does not freeze</li>
+            <li>Automatic node layout and pin type conversion</li>
+            <li>Clear error reporting</li>
+            <li>API key stored per user or read from an environment variable</li>
+        </ul>
+
         <h4>Supported nodes</h4>
-        <ul><li>Events, flow control and variables</li><li>Math and logic</li><li>Actor actions, Print String, Get Player Pawn</li></ul>
+        <ul>
+            <li>Events, flow control and variables</li>
+            <li>Math and logic</li>
+            <li>Actor actions, Print String, Get Player Pawn</li>
+        </ul>
+
         <h4>Current limits</h4>
-        <ul><li>Small graphs, roughly up to 8–10 nodes</li><li>Creates new Blueprints only, without components</li><li>Accuracy depends on the model</li><li>Tested on Windows with UE 5.9 and llama3.1</li></ul>
+        <ul>
+            <li>Small graphs, roughly up to 8–10 nodes</li>
+            <li>Creates new Blueprints only, without components</li>
+            <li>Accuracy depends on the model</li>
+            <li>Tested on Windows with UE 5.9 and llama3.1</li>
+        </ul>
+
         <h4>Next steps</h4>
-        <ul><li>Components in generated Blueprints</li><li>Automatic error fixing loop</li><li>More nodes and editing existing Blueprints</li></ul>
+        <ul>
+            <li>Components in generated Blueprints</li>
+            <li>Automatic error fixing loop</li>
+            <li>More nodes and editing existing Blueprints</li>
+        </ul>
+
+        <p class="links">
+            <a href="https://github.com/aikynmurzagaliev-art/AI_BB_Plugin.git" target="_blank" rel="noopener">GitHub ↗</a>
+        </p>
     </template>
+
     <template id="t-air-combat">
         <small>In progress</small>
         <h2>Air Combat Prototype</h2>
         <p class="tags"><span>UE5</span><span>C++</span><span>Blueprints</span></p>
-        <div class="player" data-yt="CyWDVVjbfRc" style="background-image:url(https://i.ytimg.com/vi/CyWDVVjbfRc/hqdefault.jpg)"><a href="https://youtu.be/CyWDVVjbfRc" target="_blank" rel="noopener">▶ Watch on YouTube</a></div>
+
+        <div class="player" data-yt="CyWDVVjbfRc" style="background-image:url(https://i.ytimg.com/vi/CyWDVVjbfRc/hqdefault.jpg)">
+            <a href="https://youtu.be/CyWDVVjbfRc" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+        </div>
+
         <p>A modular aircraft combat framework designed to grow into a larger game.</p>
+
         <h4>What I did</h4>
-        <ul><li>Aircraft movement with mouse-based flight controls</li><li>Combat, shooting, health and damage systems</li><li>AI turret behavior</li><li>Reusable components: Flight, Weapon, Health</li></ul>
+        <ul>
+            <li>Aircraft movement with mouse-based flight controls</li>
+            <li>Combat, shooting, health and damage systems</li>
+            <li>AI turret behavior</li>
+            <li>Reusable components: Flight, Weapon, Health</li>
+        </ul>
+
         <h4>AI</h4>
-        <ul><li>Behavior Trees and Blackboard</li><li>Custom AI tasks and target detection</li></ul>
+        <ul>
+            <li>Behavior Trees and Blackboard</li>
+            <li>Custom AI tasks and target detection</li>
+        </ul>
+
         <h4>What I learned</h4>
         <p>Modular gameplay architecture, AI behavior systems, and combining C++ with Blueprints.</p>
+
         <p class="links"><a href="https://github.com/aikynmurzagaliev-art/AirPlane" target="_blank" rel="noopener">GitHub ↗</a></p>
     </template>
+
     <template id="t-roosters-tail">
         <small>Game</small>
         <h2>Rooster's Tail</h2>
         <p class="tags"><span>C++</span><span>Blueprints</span><span>UMG</span></p>
-        <div class="player" data-yt="ZSRi9dW0LM0" style="background-image:url(https://i.ytimg.com/vi/ZSRi9dW0LM0/hqdefault.jpg)"><a href="https://youtu.be/ZSRi9dW0LM0" target="_blank" rel="noopener">▶ Watch on YouTube</a></div>
+
+        <div class="player" data-yt="ZSRi9dW0LM0" style="background-image:url(https://i.ytimg.com/vi/ZSRi9dW0LM0/hqdefault.jpg)">
+            <a href="https://youtu.be/ZSRi9dW0LM0" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+        </div>
+
         <p>The player uncovers fragments of a broken story. The collected pages reveal why the world collapsed and influence the ending.</p>
+
         <h4>What I did</h4>
-        <ul><li>Gameplay logic and interaction systems</li><li>NPC behavior and dialogue</li><li>Trigger-based events and audio</li><li>Environmental storytelling and UI</li></ul>
+        <ul>
+            <li>Gameplay logic and interaction systems</li>
+            <li>NPC behavior and dialogue</li>
+            <li>Trigger-based events and audio</li>
+            <li>Environmental storytelling and UI</li>
+        </ul>
+
         <h4>Features</h4>
-        <ul><li>Story page collection</li><li>Branching endings</li><li>Final chase sequence</li></ul>
+        <ul>
+            <li>Story page collection</li>
+            <li>Branching endings</li>
+            <li>Final chase sequence</li>
+        </ul>
+
         <h4>What I learned</h4>
         <p>Narrative-driven gameplay, event scripting and immersive storytelling.</p>
-        <p class="links"><a href="https://aikyn-murzagaliyev.itch.io/roosters-tail" target="_blank" rel="noopener">Play on itch.io ↗</a><a href="https://github.com/aikynmurzagaliev-art/Rooster-tail" target="_blank" rel="noopener">GitHub ↗</a></p>
+
+        <p class="links">
+            <a href="https://aikyn-murzagaliyev.itch.io/roosters-tail" target="_blank" rel="noopener">Play on itch.io ↗</a>
+            <a href="https://github.com/aikynmurzagaliev-art/Rooster-tail" target="_blank" rel="noopener">GitHub ↗</a>
+        </p>
     </template>
+
     <template id="t-stack-o-bot">
         <small>Gameloft test task</small>
         <h2>Stack O Bot Challenge</h2>
         <p class="tags"><span>Blueprints</span><span>StateTree</span></p>
+
         <p>Best completion times: <b>3:40</b> baseline, <b>1:50</b> big player, <b>0:45</b> logic change, <b>0:13</b> level change.</p>
+
         <h4>Big player</h4>
         <p>Scaled the character 3× and tuned capsule, camera, walk speed and jump height.</p>
-        <div class="shots"><figure><img src="images/bot-big.jpg" alt="Modified character" data-zoom tabindex="0"><figcaption>Modified character</figcaption></figure><figure><img src="images/bot-giant.jpg" alt="Scaled-up bot" data-zoom tabindex="0"><figcaption>Scaled-up bot</figcaption></figure></div>
+
+        <div class="shots">
+            <figure><img src="images/bot-big.jpg" alt="Modified character" data-zoom tabindex="0"><figcaption>Modified character</figcaption></figure>
+            <figure><img src="images/bot-giant.jpg" alt="Scaled-up bot" data-zoom tabindex="0"><figcaption>Scaled-up bot</figcaption></figure>
+        </div>
+
         <h4>Level and logic shortcuts</h4>
         <p>Moved the objectives next to spawn. Separately, moved portal activation from TriggerCompleted to BeginPlay.</p>
-        <div class="shots"><figure><img src="images/level.jpg" alt="Objectives next to spawn" data-zoom tabindex="0"><figcaption>Objectives next to spawn</figcaption></figure><figure><img src="images/portal-before.jpg" alt="Before" data-zoom tabindex="0"><figcaption>Before</figcaption></figure><figure><img src="images/portal-after.jpg" alt="After" data-zoom tabindex="0"><figcaption>After</figcaption></figure></div>
+
+        <div class="shots">
+            <figure><img src="images/level.jpg" alt="Objectives next to spawn" data-zoom tabindex="0"><figcaption>Objectives next to spawn</figcaption></figure>
+            <figure><img src="images/portal-before.jpg" alt="Before" data-zoom tabindex="0"><figcaption>Before</figcaption></figure>
+            <figure><img src="images/portal-after.jpg" alt="After" data-zoom tabindex="0"><figcaption>After</figcaption></figure>
+        </div>
+
         <h4>SideJets</h4>
         <p>Q or E in the air gives a sideways thrust, reusing the jetpack's fuel, sound and effects.</p>
-        <div class="shots"><figure><img src="images/sidejet.jpg" alt="SideJet Blueprint" data-zoom tabindex="0"><figcaption>SideJet Blueprint</figcaption></figure></div>
+
+        <div class="shots">
+            <figure><img src="images/sidejet.jpg" alt="SideJet Blueprint" data-zoom tabindex="0"><figcaption>SideJet Blueprint</figcaption></figure>
+        </div>
+
         <h4>Pea Shooter enemy</h4>
         <p>A faster ranged enemy with a custom StateTree shooting task.</p>
-        <div class="shots"><figure><img src="images/statetree.jpg" alt="StateTree" data-zoom tabindex="0"><figcaption>StateTree</figcaption></figure><figure><img src="images/shoot-task.jpg" alt="Aiming" data-zoom tabindex="0"><figcaption>Aiming</figcaption></figure><figure><img src="images/shoot-spawn.jpg" alt="Spawning the projectile" data-zoom tabindex="0"><figcaption>Spawning the projectile</figcaption></figure><figure><img src="images/projectile.jpg" alt="Damage on hit" data-zoom tabindex="0"><figcaption>Damage on hit</figcaption></figure></div>
+
+        <div class="shots">
+            <figure><img src="images/statetree.jpg" alt="StateTree" data-zoom tabindex="0"><figcaption>StateTree</figcaption></figure>
+            <figure><img src="images/shoot-task.jpg" alt="Aiming" data-zoom tabindex="0"><figcaption>Aiming</figcaption></figure>
+            <figure><img src="images/shoot-spawn.jpg" alt="Spawning the projectile" data-zoom tabindex="0"><figcaption>Spawning the projectile</figcaption></figure>
+            <figure><img src="images/projectile.jpg" alt="Damage on hit" data-zoom tabindex="0"><figcaption>Damage on hit</figcaption></figure>
+        </div>
+
         <p class="links"><a href="https://github.com/aikynmurzagaliev-art/StackOBot_Aikyn" target="_blank" rel="noopener">GitHub ↗</a></p>
     </template>
+
     <template id="t-hunting-season">
         <small>Game</small>
         <h2>Hunting Season</h2>
         <p class="tags"><span>Blueprints</span><span>AI basics</span></p>
+
         <p>Players explore, track targets and improve over repeated sessions.</p>
+
         <h4>What I did</h4>
-        <ul><li>Gameplay mechanics and player controls</li><li>Basic enemy AI</li><li>Core gameplay loop and balancing</li></ul>
+        <ul>
+            <li>Gameplay mechanics and player controls</li>
+            <li>Basic enemy AI</li>
+            <li>Core gameplay loop and balancing</li>
+        </ul>
+
         <h4>What I learned</h4>
         <p>Stronger Blueprint skills and rapid prototyping.</p>
+
         <p class="links"><a href="https://aikyn-murzagaliyev.itch.io/hunting-season" target="_blank" rel="noopener">Play on itch.io ↗</a></p>
     </template>
+
     <script src="script.js"></script>
 </body>
 </html>
